@@ -1,0 +1,2 @@
+# ChicSense
+Fashion Intelligence
